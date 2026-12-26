@@ -31,7 +31,7 @@
 <strong>Output:</strong> true
 <strong>Explanation:</strong> &quot;.*&quot; means &quot;zero or more (*) of any character (.)&quot;.
 </pre>
-
+ 
 <p>&nbsp;</p>
 <p><strong>Constraints:</strong></p>
 
