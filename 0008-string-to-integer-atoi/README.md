@@ -1,6 +1,6 @@
 <h2><a href="https://leetcode.com/problems/string-to-integer-atoi">8. String to Integer (atoi)</a></h2><h3>Medium</h3><hr><p>Implement the <code>myAtoi(string s)</code> function, which converts a string to a 32-bit signed integer.</p>
 
-<p>The algorithm for <code>myAtoi(string s)</code> is as follows:</p>
+<p>The algorithm for <code>myAtoi(string s)</code> is as follow:</p>
 
 <ol>
 	<li><strong>Whitespace</strong>: Ignore any leading whitespace (<code>&quot; &quot;</code>).</li>
